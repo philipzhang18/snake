@@ -190,7 +190,7 @@ SCREEN_UPDATE = 150    # 游戏速度（毫秒）
 
 - 感谢 [Pygame](https://www.pygame.org/) 社区提供的游戏开发框架
 - 感谢所有贡献者的支持和建议
-- 使用 [Claude Code](https://claude.com/claude-code) 协助开发
+- 使用 qwen code协助开发
 
 ## 📧 联系方式
 
